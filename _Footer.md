@@ -1,5 +1,4 @@
 Made with 💗 by asciidude
 
-Other Projects:
-* [BluemanRP](https://discord.gg/7zhPXeUKdA) _(FiveM Server, Co-Owner)_
-* [Mixify](https://discord.gg/mBh8AznxW9) _(Company, Founder)_
+Copyright © 2024 asciidude. All rights reserved.\
+Use of this code requires proper attribution.
