@@ -4,7 +4,3 @@ _This wiki acts as a series of tutorials, any PRs made to this wiki will usually
 
 ### Table of Contents
 * Nothing here yet 😔
-
-***
-
-Made with 💗 by asciidude
